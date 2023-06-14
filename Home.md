@@ -1,6 +1,6 @@
 # Welcome to the Wiki
 
-# TABLE OF CONTENTS
+**### TABLE OF CONTENTS**
 
 1. INSTALL
 
