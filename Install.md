@@ -1,0 +1,6 @@
+# Welcome to the Install Guide 
+
+## HOSTED WEBSITES USING CPANEL
+
+
+## SELF HOSTING USING XAMPP
